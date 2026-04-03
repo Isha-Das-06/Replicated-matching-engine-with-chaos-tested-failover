@@ -1,0 +1,7 @@
+﻿build/
+.claude/
+scripts/dummy.csv
+*.exe
+*.obj
+*.o
+*.bin
